@@ -1,4 +1,5 @@
-.MODEL SMALL  pasar a minuscula 
+.MODEL SMALL  pasar a minuscula ;angy rivera 2420231060 
+;;
 .CODE         
 
 ORG     100H
